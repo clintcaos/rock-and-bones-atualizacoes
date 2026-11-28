@@ -133,6 +133,12 @@
                                         "arquivo":  "windows/patch_022.pck",
                                         "bytes":  16848,
                                         "sha256":  "be550690339dfb0993bec2949b97effa98df5b4fab054183496127f798dde9bf"
+                                    },
+                                    {
+                                        "n":  23,
+                                        "arquivo":  "windows/patch_023.pck",
+                                        "bytes":  384640,
+                                        "sha256":  "b7da4ee1f5bb339aecc8206bb4fc8dd33ef135d1e16c668a4bde78878424d7c2"
                                     }
                                 ]
                 },
@@ -269,6 +275,12 @@
                                         "arquivo":  "android/patch_022.pck",
                                         "bytes":  16848,
                                         "sha256":  "be550690339dfb0993bec2949b97effa98df5b4fab054183496127f798dde9bf"
+                                    },
+                                    {
+                                        "n":  23,
+                                        "arquivo":  "android/patch_023.pck",
+                                        "bytes":  384640,
+                                        "sha256":  "b7da4ee1f5bb339aecc8206bb4fc8dd33ef135d1e16c668a4bde78878424d7c2"
                                     }
                                 ]
                 }
